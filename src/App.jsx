@@ -1,3 +1,26 @@
+// Plan jest taki:
+// komponent Bohater i komponent Potwór
+// - wyświetlają portret (obrazek/emoji)
+// - wyświetlają statystyki (HP, Atak)
+//
+// Gracz ma 5 punktów do rozdania
+// - może je dać w HP (+10 za punkt)
+// - albo w Atak (+1 za punkt)
+//
+// Potem walka:
+// - w turze gracze zadają losowe obrażenia (np. 7-13 + modyfikator z ataku)
+// - odejmowanie od HP przeciwnika
+// - sprawdzanie, czy ktoś ma <= 0 HP
+//
+// - po wygraniu kolejne 5pkt i mociejszy przeciwnik
+//
+// UI:
+// - statystyki gracza i potwora w "okienkach"
+// - log walki (np. tablica stringów -> render lista <li>)
+// - guzik Reset:
+// - resetuje walkę (HP, log)
+// - opcjonalnie resetuje punkty traitów
+
 import { useState, useEffect, useRef } from "react";
 
 const InitialHero = { maxHp: 100, hp: 100, attack: 10, points: 5 };
