@@ -1,4 +1,9 @@
 @import "tailwindcss";
+
 ::-webkit-scrollbar {
   display: none;
+}
+
+* {
+  font-family: "Quintessential";
 }
